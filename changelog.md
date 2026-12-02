@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.8
+
+Updated for patch 12.1.7.
+
 ## 0.0.7
 
 - Fixed resetting to defaults not fully refreshing the saved settings.
